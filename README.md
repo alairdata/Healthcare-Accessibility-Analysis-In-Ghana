@@ -40,7 +40,7 @@ So I decided to build one myself.
 
 Finding consolidated healthcare facility data for Ghana turned out to be painfully difficult. I searched everywhere — the Humanitarian Data Exchange, various newsrooms and open data platforms. The best I could find was around 3,000–4,000 facilities. For an entire country, that felt incomplete.
 
-Then one day, I revisited the project and remembered the **Ghana Health Service** platform. I wrote Selenium code to extract their data, and within **15 minutes**, I had what months of searching couldn't give me: **10,337 healthcare facilities** distributed across all 16 regions of Ghana.
+Then i was able to gather comprehensive data of about 10,000+ healthcare facilities.
 
 This was, by far, the richest dataset I had ever worked with for any analysis.
 
